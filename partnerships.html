@@ -6,6 +6,7 @@
   <meta name="description" content="Explore community partnerships through VoluNet.">
   <title>Partnerships — VoluNet</title>
   <link rel="stylesheet" href="styles.css">
+  <script src="app.js" defer></script>
 </head>
 <body>
   <header class="site-header">
@@ -30,9 +31,23 @@
         <article class="partner-card"><div class="partner-avatar partner-avatar-peach">C</div><div><span class="partner-type">Education</span><h3>Community Learning Hub</h3><p>Creates practical learning opportunities for students and adults.</p></div><span class="partner-arrow">↗</span></article>
         <article class="partner-card"><div class="partner-avatar partner-avatar-blue">N</div><div><span class="partner-type">Neighborhood</span><h3>Northside Pantry</h3><p>Coordinates food access and volunteer-led distribution.</p></div><span class="partner-arrow">↗</span></article>
       </div>
-      <div class="notice-box"><span class="notice-icon">✳</span><div><strong>Interested in partnering?</strong><p>Organizations can join VoluNet to post opportunities and assistance requests.</p></div><a class="button button-dark" href="mailto:organizations@volunet.org?subject=Organization Membership">Join as organization <span>↗</span></a></div>
+      <div class="notice-box"><span class="notice-icon">✳</span><div><strong>Interested in partnering?</strong><p>Organizations can join VoluNet to post opportunities and assistance requests.</p></div><button class="button button-dark" type="button" id="join-organization-button">Join as organization <span>↗</span></button></div>
     </section>
   </main>
+  <dialog class="dialog-card" id="join-organization-dialog">
+    <form class="dialog-inner" id="join-organization-form" method="dialog">
+      <p class="eyebrow">Organization membership</p>
+      <h2>Join VoluNet</h2>
+      <p>Submit your organization details to join the community network.</p>
+      <div class="form-grid">
+        <label>Organization name<input name="organization" required></label>
+        <label>Contact person<input name="contact" required></label>
+        <label>Email address<input name="email" type="email" required></label>
+        <label>Phone number<input name="phone" type="tel" required></label>
+      </div>
+      <div class="dialog-actions"><button class="button button-outline-action" type="button" id="join-cancel">Cancel</button><button class="button button-dark" type="submit">Submit application</button></div>
+    </form>
+  </dialog>
   <footer class="site-footer page-width"><a class="brand" href="index.html"><span class="brand-mark">VN</span><span>VoluNet<span class="brand-dot">.</span></span></a><p>Connecting help with the people and places that need it.</p><span>© 2026 VoluNet</span></footer>
 </body>
 </html>

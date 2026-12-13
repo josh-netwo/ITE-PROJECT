@@ -55,3 +55,22 @@ document.querySelectorAll(".dashboard-tab").forEach((tab) => {
     tab.classList.add("active");
   });
 });
+
+const joinOrganizationDialog = document.querySelector("#join-organization-dialog");
+const joinOrganizationForm = document.querySelector("#join-organization-form");
+
+document.querySelector("#join-organization-button")?.addEventListener("click", () => {
+  joinOrganizationDialog?.showModal();
+});
+
+document.querySelector("#join-cancel")?.addEventListener("click", () => {
+  joinOrganizationDialog?.close();
+});
+
+joinOrganizationForm?.addEventListener("submit", (event) => {
+  event.preventDefault();
+  const organization = new FormData(joinOrganizationForm).get("organization");
+  joinOrganizationDialog.close();
+  joinOrganizationForm.reset();
+  alert(`Application submitted${organization ? ` for ${organization}` : ""}. Thank you for joining VoluNet!`);
+});
