@@ -6,6 +6,7 @@
   <meta name="description" content="View community participation and impact through VoluNet.">
   <title>Participation — VoluNet</title>
   <link rel="stylesheet" href="styles.css">
+  <script src="app.js" defer></script>
 </head>
 <body>
   <header class="site-header">
@@ -23,7 +24,22 @@
       <span class="status-pill"><span></span> Updated this month</span>
     </section>
     <section class="content-panel">
-      <div class="panel-heading"><div><p class="eyebrow">Community snapshot</p><h2>Participation at a glance</h2></div><span class="placeholder-tag">December 2026</span></div>
+      <div class="panel-heading"><div><p class="eyebrow">Organization dashboard</p><h2>Hope in the Box</h2></div><span class="placeholder-tag">Organization view</span></div>
+      <div class="dashboard-tabs" aria-label="Dashboard sections"><button class="dashboard-tab active" type="button">Overview</button><button class="dashboard-tab" type="button">Opportunities</button><button class="dashboard-tab" type="button">Registrations</button><button class="dashboard-tab" type="button">Requests</button></div>
+      <div class="dashboard-grid">
+        <article class="stat-card"><span class="stat-label">Active opportunities</span><strong>4</strong><span class="stat-foot">Create and manage</span></article>
+        <article class="stat-card"><span class="stat-label">Volunteer registrations</span><strong>75</strong><span class="stat-foot">Across 4 activities</span></article>
+        <article class="stat-card"><span class="stat-label">Attendance rate</span><strong>92<span>%</span></strong><span class="stat-foot">Last 30 days</span></article>
+        <article class="stat-card"><span class="stat-label">Active requests</span><strong>3</strong><span class="stat-foot">Track request status</span></article>
+      </div>
+      <div class="panel-heading" style="margin:10px 0 12px">
+        <div><p class="eyebrow">Organization tools</p><h2>Create and manage</h2></div>
+        <div class="opportunity-actions">
+          <button class="button button-dark organization-action" type="button" data-action="Create volunteer opportunity">Create opportunity</button>
+          <button class="button button-outline-action organization-action" type="button" data-action="Post donation request">Post donation request</button>
+          <button class="button button-outline-action organization-action" type="button" data-action="Update organization profile">Update profile</button>
+        </div>
+      </div>
       <p class="panel-intro">A transparent overview of recent activity helps partners understand where help is making an impact.</p>
       <div class="stats-grid">
         <article class="stat-card"><span class="stat-label">Volunteer hours</span><strong>184</strong><span class="stat-foot">Across 12 initiatives</span></article>
@@ -41,6 +57,20 @@
       <p class="privacy-note"><span aria-hidden="true">ⓘ</span> Community totals are shared as aggregate information and do not include personal details.</p>
     </section>
   </main>
+  <dialog class="dialog-card" id="organization-dialog">
+    <form class="dialog-inner" id="organization-form" method="dialog">
+      <p class="eyebrow">Organization dashboard</p>
+      <h2 id="organization-dialog-title">Create volunteer opportunity</h2>
+      <p id="organization-dialog-description">Enter the details for this organization update.</p>
+      <div class="form-grid">
+        <label>Title or name<input name="title" required></label>
+        <label>Date or deadline<input name="date" type="date" required></label>
+        <label>Location<input name="location" required></label>
+        <label>Volunteers or quantity<input name="quantity" type="number" min="1" required></label>
+      </div>
+      <div class="dialog-actions"><button class="button button-outline-action organization-cancel" type="button">Cancel</button><button class="button button-dark" type="submit">Save update</button></div>
+    </form>
+  </dialog>
   <footer class="site-footer page-width"><a class="brand" href="index.html"><span class="brand-mark">VN</span><span>VoluNet<span class="brand-dot">.</span></span></a><p>Connecting help with the people and places that need it.</p><span>© 2026 VoluNet</span></footer>
 </body>
 </html>

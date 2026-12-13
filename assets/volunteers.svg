@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="480" viewBox="0 0 720 480" role="img" aria-labelledby="title desc">
+  <title id="title">Volunteers working together</title>
+  <desc id="desc">A community volunteer group sorting boxes and sharing supplies</desc>
+  <rect width="720" height="480" fill="#edf1e5"/>
+  <circle cx="360" cy="116" r="78" fill="#efd29f"/>
+  <path d="M0 376c130-58 280-53 370-20 116 42 220 15 350-30v154H0z" fill="#cbd8bd"/>
+  <rect x="62" y="300" width="596" height="20" rx="10" fill="#aebda1"/>
+  <rect x="86" y="320" width="548" height="18" rx="9" fill="#839579"/>
+
+  <g>
+    <circle cx="196" cy="184" r="48" fill="#b97d5d"/>
+    <path d="M145 174c8-50 92-62 106 5-27-12-51-14-106-5z" fill="#3c4d40"/>
+    <path d="M112 320c12-77 42-112 84-112 46 0 78 37 91 112z" fill="#5f806b"/>
+    <path d="M178 320c-8-62 2-96 18-112 19 16 31 50 25 112z" fill="#496a56"/>
+  </g>
+
+  <g>
+    <circle cx="360" cy="168" r="53" fill="#d69d75"/>
+    <path d="M307 161c7-57 103-65 108 3-37-13-69-15-108-3z" fill="#6e5545"/>
+    <path d="M257 322c10-82 50-128 103-128 58 0 96 46 108 128z" fill="#efcf9e"/>
+    <path d="M360 194v128" stroke="#d2b47f" stroke-width="3"/>
+  </g>
+
+  <g>
+    <circle cx="526" cy="188" r="48" fill="#96684f"/>
+    <path d="M475 179c5-48 94-68 105 3-34-14-68-16-105-3z" fill="#25392d"/>
+    <path d="M445 322c10-74 39-108 82-108 48 0 79 35 91 108z" fill="#c47f62"/>
+  </g>
+
+  <g>
+    <rect x="112" y="275" width="112" height="92" rx="8" fill="#d4a36d"/>
+    <path d="M112 275h112l-16-38H128z" fill="#e8c28e"/>
+    <rect x="452" y="283" width="132" height="84" rx="8" fill="#b86f50"/>
+    <path d="M452 283h132l-18-42H470z" fill="#d99a74"/>
+  </g>
+
+  <g fill="#f8f7ef">
+    <rect x="139" y="297" width="58" height="8" rx="4"/>
+    <rect x="139" y="318" width="58" height="8" rx="4"/>
+    <rect x="490" y="302" width="54" height="8" rx="4"/>
+  </g>
+
+  <g opacity=".9" fill="#78906d">
+    <circle cx="330" cy="95" r="7"/><circle cx="347" cy="76" r="5"/><circle cx="377" cy="79" r="8"/>
+  </g>
+</svg>

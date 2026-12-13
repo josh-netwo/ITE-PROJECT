@@ -17,7 +17,7 @@ Open `index.html` in a browser. No build step or dependencies are required. The 
 
 ## Prototype limitations
 
-This version is for layout and feature discussion only. Content and metrics are illustrative placeholders. There is no backend, database, authentication, user-submitted content, donation processing, partner verification, volunteer sign-up, or participation tracking. Buttons that imply future actions are intentionally disabled or labeled as coming soon.
+This version is for layout and feature discussion only. Content and metrics are illustrative placeholders. The volunteer registration dialog demonstrates the intended interaction, but there is no backend, database, authentication, donation processing, or persistent record storage.
 
 ## Possible next steps
 
