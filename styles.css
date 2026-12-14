@@ -233,6 +233,18 @@ td small { display: block; color: #929a92; font-size: 8px; font-weight: 400; }
 .dialog-actions { display: flex; justify-content: flex-end; gap: 8px; margin-top: 18px; }
 .dialog-actions .button { border: 0; cursor: pointer; }
 
+.tour-scrim { position: fixed; z-index: 9998; inset: 0; pointer-events: auto; }
+.tour-spotlight { position: relative !important; z-index: 10000 !important; outline: 3px solid #d88c68; outline-offset: 5px; box-shadow: 0 0 0 9999px rgb(25 37 29 / 62%); pointer-events: none; }
+.tour-card { position: fixed; z-index: 10002; right: 24px; bottom: 24px; width: min(390px, calc(100% - 48px)); padding: 22px; border: 1px solid var(--line); border-radius: 9px; color: var(--ink); background: white; box-shadow: 0 16px 55px rgb(17 28 20 / 24%); }
+.tour-card .eyebrow { margin-bottom: 8px; color: #a56d4e; }
+.tour-card h2 { margin: 0 0 8px; font-size: 21px; letter-spacing: -.5px; }
+.tour-card p:not(.eyebrow) { margin: 0; color: var(--muted); font-size: 12px; line-height: 1.7; }
+.tour-progress { display: block; margin-top: 15px; color: #879087; font-size: 10px; font-weight: 700; }
+.tour-controls { display: flex; align-items: center; gap: 8px; margin-top: 15px; }
+.tour-controls .button { min-height: 38px; padding-inline: 13px; cursor: pointer; }
+.tour-controls .tour-skip { margin-right: auto; padding: 0; color: #78827a; background: transparent; font-size: 10px; }
+.tour-replay { position: fixed; z-index: 100; bottom: 18px; left: 18px; min-height: 36px; padding: 0 13px; border: 1px solid var(--line); border-radius: 20px; color: var(--green); background: white; box-shadow: 0 4px 16px rgb(20 30 23 / 10%); cursor: pointer; font: inherit; font-size: 11px; font-weight: 700; }
+
 @media (max-width: 900px) {
   .site-header { flex-wrap: wrap; padding-block: 15px; }
   .main-nav { order: 3; width: 100%; justify-content: flex-start; overflow-x: auto; }
@@ -280,4 +292,5 @@ td small { display: block; color: #929a92; font-size: 8px; font-weight: 400; }
   .org-feature .text-link { width: 100%; margin-left: 64px; }
   .points-strip, .reward-grid, .dashboard-grid { grid-template-columns: 1fr; }
   .form-grid { grid-template-columns: 1fr; }
+  .tour-card { right: 12px; bottom: 12px; width: calc(100% - 24px); padding: 18px; }
 }
